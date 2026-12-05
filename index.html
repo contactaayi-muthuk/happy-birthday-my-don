@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy 40th Birthday, K. Kumar ✦ The Legend</title>
+  <meta name="theme-color" content="#0b0907" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&family=Poppins:wght@200;300;400;500;600;800&family=Caveat:wght@500;700&family=Oswald:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/gallery3d.css" />
+</head>
+<body class="is-locked">
+  <!-- Ink splash used when the gate opens -->
+  <svg class="ink" id="ink" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="inkf" x="-50%" y="-50%" width="200%" height="200%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="7" />
+        <feDisplacementMap in="SourceGraphic" scale="9" />
+      </filter>
+    </defs>
+    <g filter="url(#inkf)">
+      <circle class="blot b1" cx="50" cy="50" r="12" />
+      <circle class="blot b2" cx="38" cy="44" r="7" />
+      <circle class="blot b3" cx="63" cy="58" r="8" />
+      <circle class="blot b4" cx="56" cy="36" r="5" />
+      <circle class="blot b5" cx="42" cy="62" r="6" />
+    </g>
+  </svg>
+
+  <!-- ── 00 · Gate ── -->
+  <div class="gate" id="gate">
+    <div class="gate-glow" aria-hidden="true"></div>
+    <div class="gate-inner">
+      <span class="eyebrow">08 · 12 · 2026 &nbsp;·&nbsp; A surprise for the Legend</span>
+      <h1 class="gate-title">Somebody special <em>turns 40</em> today.</h1>
+      <p class="gate-sub">Turn the sound of your heart up. Then tap.</p>
+      <button class="pill pill-gold" id="openBtn" type="button">Open your surprise ✦</button>
+    </div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+  <div class="cursor-ink" id="cursorInk" aria-hidden="true"></div>
+
+  <main id="main">
+    <!-- ── 01 · Hero (editorial author hero) ── -->
+    <section class="hero" id="hero">
+      <canvas class="fx-canvas" id="heroFw" aria-hidden="true"></canvas>
+      <div class="hero-name" aria-hidden="true"><span>KUMAR</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-rv>Est. 08 December 1986</span>
+          <p class="hero-myth" data-rv>The Man. The Myth. <em>The Legend.</em></p>
+          <h1 class="hero-title" data-split>Happy 40th Birthday,<br /><em class="nowrap">K. Kumar!</em></h1>
+          <p class="lead" data-rv>40 years of adventures, happiness, passion, achievements and unforgettable memories. One extraordinary person. A million reasons to celebrate.</p>
+          <div class="hero-cta" data-rv>
+            <a class="pill pill-gold" href="#about">Explore His World</a>
+            <span class="motto">“Simple But Significant.”</span>
+          </div>
+        </div>
+        <div class="hero-portrait" id="portrait" data-rv>
+          <div class="arch">
+            <div class="ph bw" data-src="hero"></div>
+            <div class="ph colour" data-src="hero"></div>
+          </div>
+          <div class="badge-40"><b>40</b><span>years<br/>young</span></div>
+          <p class="hint">move over the photo ✦</p>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#strike"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- Photo ribbon -->
+    <div class="ribbon light" aria-hidden="true">
+      <div class="ribbon-track" id="ribbonA"></div>
+      <div class="ribbon-track rev" id="ribbonB"></div>
+    </div>
+
+    <!-- Lightning reveal -->
+    <section class="strike" id="strike">
+      <div class="clouds" aria-hidden="true"></div>
+      <canvas class="fx-canvas" id="lightning" aria-hidden="true"></canvas>
+      <h2 class="sr-only">Happy 40th Kumar</h2>
+      <div class="strike-copy">
+        <p class="lead" data-late>Four decades. One <em>thunderstorm</em> of a personality.</p>
+        <span class="hint" data-late>Move near the letters · tap to strike</span>
+      </div>
+    </section>
+
+    <!-- ── 02 · About: cinematic scene ── -->
+    <section class="summit intro" id="about" aria-label="Meet the legend, Kumar">
+      <div class="sm-stage">
+        <div class="sm-layer sm-back">
+          <img alt="" />
+          <video class="sm-rain" muted playsinline preload="none" aria-hidden="true"></video>
+          <video class="sm-rain" muted playsinline preload="none" aria-hidden="true"></video>
+          <div class="sm-shade"></div>
+        </div>
+        <div class="sm-head">
+          <p class="sm-kicker" aria-hidden="true">Meet the Legend</p>
+          <h2 class="sm-word" aria-label="Meet the Legend, Kumar"><span aria-hidden="true">K</span><span aria-hidden="true">u</span><span aria-hidden="true">m</span><span aria-hidden="true">a</span><span aria-hidden="true">r</span></h2>
+        </div>
+        <div class="sm-layer sm-mid"><img alt="" /></div>
+        <div class="sm-layer sm-front"><div class="sm-glass"></div><img alt="" /></div>
+      </div>
+
+
+      <div class="sm-opening"><img alt="" /><video class="sm-tilt" muted playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="sm-doors" aria-hidden="true"><i class="l"></i><i class="r"></i></div>
+    </section>
+
+    <!-- ── 02 · About: story ── -->
+    <section class="about wrap light" id="about-copy">
+      <div class="about-photo cine" data-rv><div class="ph" data-src="about"></div><span class="cine-tag">K. Kumar · Chennai</span></div>
+      <div class="about-copy">
+        <span class="eyebrow" data-rv>02 · About Kumar</span>
+        <h2 data-split>One Man. Many Passions. <em>Endless Stories.</em></h2>
+        <p data-rv>Born on 8th December 1986, K. Kumar is someone who believes in enjoying the little things in life while exploring its greatest adventures.</p>
+        <p data-rv>A coffee lover, dosai enthusiast, Royal Enfield lover, passionate traveller, gadget enthusiast, animal lover, die-hard Rajinikanth fan, devoted MS Dhoni fan and a devotee of Lord Ayyappan.</p>
+        <p data-rv>An independent entrepreneur from Chennai with a passion for exploring new possibilities and creating unforgettable memories.</p>
+        <p class="big-quote" data-rv>Simply, the most <em>awesome</em> person in the world!</p>
+      </div>
+    </section>
+
+    <!-- ── Tunnel of memories: a hollow cylinder of photos that dives in on its own ── -->
+    <section class="tunnel" id="tunnel" aria-label="A tunnel of memories">
+      <div class="tn-view" id="tnView" aria-hidden="true"></div>
+      <div class="tn-depth" id="tnDepth" aria-hidden="true"></div>
+      <div class="tn-shade" aria-hidden="true"></div>
+      <div class="tn-copy" id="tnCopy">
+        <span class="eyebrow">A Tunnel of Memories</span>
+        <h2>Forty Years. <em>One Journey.</em></h2>
+        <p>Step inside, every tile is a moment.</p>
+      </div>
+    </section>
+
+    <!-- ── 03 · Know the Legend ── -->
+    <section class="legend wrap" id="legend">
+      <div class="file" data-rv>
+        <div class="file-head">
+          <span class="eyebrow">03 · Know the Legend</span>
+          <span class="stamp">Classified<br/>Legend</span>
+        </div>
+        <dl class="file-rows">
+          <div><dt>Name</dt><dd>K. Kumar</dd></div>
+          <div><dt>Date of Birth</dt><dd>8 December 1986</dd></div>
+          <div><dt>Hometown</dt><dd>Chennai</dd></div>
+          <div><dt>Profession</dt><dd>Self-Employed</dd></div>
+          <div><dt>School</dt><dd>Boston Matriculation Higher Secondary School</dd></div>
+          <div><dt>University</dt><dd>Dr. M.G.R. University</dd></div>
+          <div><dt>Professional Journey</dt><dd>MyVoltas</dd></div>
+          <div><dt>Favourite God</dt><dd>Lord Ayyappan</dd></div>
+          <div><dt>Life Motto</dt><dd><em>Simple But Significant.</em></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ── 04 · The Kumar Universe (scroll-scrubbed studio scene) ── -->
+    <section class="nv" id="universe">
+      <div class="nv-stage" id="nvStage">
+        <div class="nv-scene" aria-hidden="true"><canvas id="nvCanvas"></canvas><div class="nv-grain"></div><div class="nv-vignette"></div></div>
+
+        <!-- hero frame -->
+        <div class="nv-hero">
+          <div class="nv-frame">
+            <img class="nv-still nv-still-hero" alt="" />
+            <h2 class="nv-word" aria-label="The Kumar Universe">
+              <span class="nv-part nv-a" data-target="464" data-left="53"><span>K</span><span>u</span><span>m</span><span>a</span><span>r</span></span>
+              <svg class="nv-reg" viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="31" fill="none" stroke="currentColor" stroke-width="7" /><text x="35" y="45.5" text-anchor="middle" font-size="29" font-weight="800" fill="currentColor" font-family="Archivo, sans-serif">40</text></svg>
+              <span class="nv-part nv-b" data-target="737" data-left="650"><span>U</span><span>N</span><span>I</span><span>V</span><span>E</span><span>R</span><span>S</span><span>E</span></span>
+            </h2>
+            <p class="nv-copy nv-c1"><span><i><b>04 · BUILT FROM</b></i></span><span><i>TEN PASSIONS, ONE</i></span><span><i>LEGEND</i></span></p>
+            <p class="nv-copy nv-c2"><span><i>MEET ALL</i></span><span><i><b>10 THINGS</b></i></span><span><i>THAT MAKE HIM SPECIAL</i></span></p>
+            <p class="nv-tag">KMR1986.<svg viewBox="0 0 46 8" aria-hidden="true"><path d="M1 4h44M40.5 1 45 4l-4.5 3" /></svg></p>
+            <p class="nv-hint">Scroll to explore ↓</p>
+          </div>
+        </div>
+
+        <!-- pinned story: one card per passion -->
+        <div class="nv-story" id="nvStory">
+          <div class="nv-stick">
+            <div class="nv-cards" id="nvCards">
+              <article class="nv-card"><span class="nv-label">01 /</span><span class="nv-ico">☕</span><h3><span><i>COFFEE</i></span><span><i>LOVER</i></span></h3><p>A perfect day always begins with a perfect cup of <em>coffee</em>.</p></article>
+              <article class="nv-card"><span class="nv-label">02 /</span><span class="nv-ico">🥞</span><h3><span><i>DOSAI</i></span><span><i>LOVER</i></span></h3><p>Crispy dosai isn't just food. It's <em>happiness</em> served on a plate!</p></article>
+              <article class="nv-card"><span class="nv-label">03 /</span><span class="nv-ico">😎</span><h3><span><i>SUPERSTAR</i></span><span><i>RAJINI FAN</i></span></h3><p>Style, simplicity and attitude — <em>Thalaivar</em> forever!</p></article>
+              <article class="nv-card"><span class="nv-label">04 /</span><span class="nv-ico">🏏</span><h3><span><i>MS DHONI</i></span><span><i>FAN</i></span></h3><p><em>Thala</em> isn't just a cricketer. He is an emotion, an inspiration and a legend.</p></article>
+              <article class="nv-card"><span class="nv-label">05 /</span><span class="nv-ico">🙏</span><h3><span><i>LORD AYYAPPAN</i></span><span><i>DEVOTEE</i></span></h3><p>Faith in his heart. Strength in his soul. Devotion in his journey. Lord Ayyappan represents faith, discipline, simplicity and inner strength. <em>Swamiye Saranam Ayyappa!</em></p></article>
+              <article class="nv-card"><span class="nv-label">06 /</span><span class="nv-ico">🏍️</span><h3><span><i>ROYAL ENFIELD</i></span><span><i>LOVER</i></span></h3><p>Four wheels move the body. <em>Two wheels move the soul.</em></p></article>
+              <article class="nv-card"><span class="nv-label">07 /</span><span class="nv-ico">🐾</span><h3><span><i>ANIMAL</i></span><span><i>LOVER</i></span></h3><p>A heart filled with unconditional love for animals. Every little soul deserves <em>kindness</em>.</p></article>
+              <article class="nv-card"><span class="nv-label">08 /</span><span class="nv-ico">✈️</span><h3><span><i>PASSIONATE</i></span><span><i>TRAVELLER</i></span></h3><p>New destinations, unexplored roads and <em>unforgettable</em> experiences.</p></article>
+              <article class="nv-card"><span class="nv-label">09 /</span><span class="nv-ico">🧭</span><h3><span><i>ADVENTURE</i></span><span><i>SEEKER</i></span></h3><p>Life is meant to be <em>explored</em>, not just lived.</p></article>
+              <article class="nv-card"><span class="nv-label">10 /</span><span class="nv-ico">📱</span><h3><span><i>GADGET</i></span><span><i>ENTHUSIAST</i></span></h3><p>Always curious, always exploring and always excited about the <em>latest technology</em>.</p></article>
+            </div>
+            <div class="nv-dashes" id="nvDashes" aria-hidden="true"></div>
+            <p class="nv-count" id="nvCount" aria-hidden="true">01 / 10</p>
+            <img class="nv-still nv-still-story" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 05 · Royal Enfield (scroll-driven ride) ── -->
+    <section class="ride" id="ride">
+      <div class="ride-sticky">
+        <div class="ride-copy wrap">
+          <span class="eyebrow">05 · His Royal Enfield Journey</span>
+          <h2>A Love Story on <em>Two Wheels</em></h2>
+          <p class="ride-year"><span id="rideYear">2011</span></p>
+          <p class="lead"><b>16 July 2011 – A Special Day.</b> The day his first bike was registered, marking the beginning of a memorable journey. More than just a motorcycle, his love for riding represents freedom, adventure and the joy of exploring the unknown.</p>
+        </div>
+        <div class="road" aria-hidden="true">
+          <div class="road-photos" id="roadPhotos"></div>
+          <div class="road-line"></div>
+          <div class="bike" id="bike">🏍️</div>
+        </div>
+        <p class="ride-tag">Born to Ride. <em>Destined to Explore.</em></p>
+      </div>
+    </section>
+
+    <!-- ── 06 · Digital memories ── -->
+    <section class="digital wrap light" id="digital">
+      <div class="head-center">
+        <span class="eyebrow" data-rv>06 · His Digital Memories</span>
+        <h2 data-split>A Journey Through <em>Facebook</em></h2>
+        <p class="lead" data-rv>Every post tells a story. Every memory captures a moment.</p>
+      </div>
+      <div class="stats">
+        <div class="stat" data-rv><b><span data-count="1000">0</span>+</b><h3>Friends</h3><p>A world of connections and friendships.</p></div>
+        <div class="stat" data-rv><b><span data-count="902">0</span></b><h3>Posts</h3><p>Hundreds of moments, memories and experiences.</p></div>
+        <div class="stat" data-rv><b class="date">7 Mar <span data-count="2011" data-plain>0</span></b><h3>The First Post</h3><p>The beginning of his Facebook posting journey.</p></div>
+      </div>
+      <p class="center-note" data-rv>From everyday happiness to extraordinary adventures, his digital memories reflect the person he truly is.</p>
+    </section>
+
+    <!-- ── 07 · Adventures ── -->
+    <section class="adventures wrap" id="adventures">
+      <span class="eyebrow" data-rv>07 · The Adventures of Kumar</span>
+      <h2 data-split>Life Is an Adventure. <em>Enjoy Every Moment.</em></h2>
+      <div class="adv-grid">
+        <article class="adv" data-rv>
+          <div class="adv-pic"><div class="ph" data-photo="35"></div></div>
+          <span class="adv-tag">Chapter I</span>
+          <h3>Kumar Vekey</h3>
+          <p>Exploring new destinations, experiencing different cultures and collecting memories along the way. <em>Every journey is a new chapter.</em></p>
+        </article>
+        <article class="adv offset" data-rv>
+          <div class="adv-pic"><div class="ph" data-photo="36"></div></div>
+          <span class="adv-tag">Chapter II</span>
+          <h3>Kumar Arctic</h3>
+          <p>Adventure beyond boundaries. A spirit that never stops exploring and a heart that embraces the extraordinary.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── 08 · ARVELA ── -->
+    <section class="arvela light" id="arvela">
+      <div class="arvela-rays" aria-hidden="true"></div>
+      <span class="eyebrow" data-rv>08 · The Entrepreneur in Him</span>
+      <p class="arvela-kicker" data-rv>New Dreams. New Beginnings.</p>
+      <h2 class="arvela-word" id="arvelaWord" aria-label="ARVELA"><span>A</span><span>R</span><span>V</span><span>E</span><span>L</span><span>A</span></h2>
+      <p class="lead" data-rv>Introducing his latest milestone — a new chapter in Kumar's entrepreneurial journey, reflecting his passion, ambition and determination to explore new opportunities.</p>
+      <p class="arvela-quote" data-rv>“Every great achievement begins with the courage to take the first step.”</p>
+      <p data-rv>Here's to new beginnings, greater achievements and endless possibilities!</p>
+      <a class="pill pill-gold" href="https://www.arvela.in/" target="_blank" rel="noopener" data-rv>Explore ARVELA ↗</a>
+    </section>
+
+    <!-- ── 09 · Timeline ── -->
+    <section class="timeline wrap" id="timeline">
+      <div class="head-center">
+        <span class="eyebrow" data-rv>09 · His Life Timeline</span>
+        <h2 data-split>Forty Years, <em>One Story</em></h2>
+      </div>
+      <ol class="tl" id="tl">
+        <li><span class="tl-when">1986</span><h3>A Legend Was Born</h3><p>8 December 1986 — the beginning of an extraordinary life.</p></li>
+        <li><span class="tl-when">School Days</span><h3>Boston Matriculation</h3><p>Beautiful childhood memories at Boston Matriculation Higher Secondary School.</p></li>
+        <li><span class="tl-when">University Days</span><h3>Dr. M.G.R. University</h3><p>A new chapter of learning at Dr. M.G.R. University.</p></li>
+        <li><span class="tl-when">7 March 2011</span><h3>Digital Memories Begin</h3><p>His first Facebook post.</p></li>
+        <li><span class="tl-when">16 July 2011</span><h3>The Bike Journey Begins</h3><p>The registration of his first motorcycle.</p></li>
+        <li><span class="tl-when">Professional Journey</span><h3>His Own Path</h3><p>Building his own path through independence, passion and determination.</p></li>
+        <li><span class="tl-when">2026</span><h3>A New Entrepreneurial Chapter</h3><p>Celebrating the launch of ARVELA.</p></li>
+        <li class="tl-final"><span class="tl-when">8 December 2026</span><h3>The Fabulous 40</h3><p>Celebrating four decades of an extraordinary person.</p></li>
+      </ol>
+    </section>
+
+    <!-- ── 10 · Forty years of awesomeness ── -->
+    <section class="forty light" id="forty">
+      <div class="forty-num" aria-hidden="true"><span data-count="40" data-plain>0</span></div>
+      <h2 data-split>Forty Years of <em>Awesomeness</em></h2>
+      <ul class="chips">
+        <li>40 Years of Life</li><li>1,000+ Facebook Friends</li><li>902 Facebook Posts</li>
+        <li>15+ Years of Bike Memories</li><li>Countless Adventures</li><li>Unlimited Love for Animals</li>
+        <li>Faith in Lord Ayyappan</li><li>Endless Reasons to Smile</li><li class="gold">One Irreplaceable Brother</li>
+      </ul>
+    </section>
+
+    <!-- ── 11 · Gallery — "The Big Top": a curved 3D passage of memories ── -->
+    <section class="rg" id="gallery" aria-label="Memory Gallery">
+      <div class="rg-sticky">
+        <div class="rg-view" id="rgView" aria-hidden="true"></div>
+        <div class="rg-haze" id="rgHaze" aria-hidden="true"></div>
+        <div class="rg-veil" id="rgVeil" aria-hidden="true"></div>
+
+        <div class="rg-ui" id="rgUi">
+          <header class="rg-top">
+            <span class="rg-logo"><b>11</b> · Memory Gallery</span>
+            <nav class="rg-links" aria-label="Gallery">
+              <button type="button" data-go="walk">Walk</button>
+              <button type="button" data-go="list">All memories</button>
+              <button type="button" data-go="fav">Favourites</button>
+            </nav>
+            <button class="rg-ico rg-favbtn" id="rgFavBtn" type="button" aria-label="Open favourites">
+              <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.3 3 4.8 6.4 4.8c2.1 0 3.4 1.2 4.1 2.4h3c.7-1.2 2-2.4 4.1-2.4 3.4 0 5.2 3.5 3.6 6.6C19 15.6 12 20 12 20z" /></svg>
+              <i class="rg-badge" id="rgBadge" hidden>0</i>
+            </button>
+          </header>
+
+          <div class="rg-arrows">
+            <button class="rg-arrow" id="rgPrev" type="button" aria-label="Previous memory"><svg viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" /></svg></button>
+            <button class="rg-arrow" id="rgNext" type="button" aria-label="Next memory"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></button>
+          </div>
+
+          <p class="rg-hint" id="rgHint">
+            <span class="rg-m"><span class="rg-l" data-a="Scroll or drag to walk round" data-b="Click the photo to open it">Scroll or drag to walk round</span></span>
+            <span class="rg-m"><span class="rg-l" data-a="Click a photo to look closer" data-b="Esc or click away to step back">Click a photo to look closer</span></span>
+          </p>
+
+          <div class="rg-toggle" role="group" aria-label="View">
+            <button type="button" class="on" data-go="walk">Gallery</button>
+            <button type="button" data-go="list">List</button>
+          </div>
+
+          <div class="rg-cap">
+            <span class="rg-m"><span class="rg-l rg-kicker">You are walking past · <b id="rgNow">Childhood Memories</b></span></span>
+            <div class="rg-row">
+              <span class="rg-m"><span class="rg-l"><h2 class="rg-h1" id="rgH1">Memory <br class="rg-br" />Lane</h2></span></span>
+              <span class="rg-m rg-enter-m"><button class="rg-l rg-enter" id="rgEnter" type="button" data-go="list">See all 74 memories →</button></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 12 · Letter ── -->
+    <section class="letter-sec light" id="letter">
+      <canvas class="fx-canvas" id="letterFw" aria-hidden="true"></canvas>
+      <span class="eyebrow" data-rv>12 · A Special Birthday Message</span>
+      <h2 data-split>To the Most Awesome <em>Brother</em> in the World</h2>
+      <div class="paper" id="paper">
+        <div class="paper-text" id="letterText" aria-live="off"></div>
+        <span class="pen" id="pen" aria-hidden="true"></span>
+      </div>
+      <button class="pill pill-ghost" id="skipLetter" type="button">Show the whole letter</button>
+    </section>
+
+    <!-- ── 13 · Wishes ── -->
+    <section class="wishes wrap" id="wishes">
+      <div class="wish-intro">
+        <span class="eyebrow" data-rv>13 · Birthday Wishes</span>
+        <h2 data-split>Leave a Little Love for <em>the Legend</em></h2>
+        <p data-rv>Make Kumar's 40th birthday even more special with your heartfelt wishes, favourite memories and beautiful messages.</p>
+      </div>
+      <form class="wish-form" id="wishForm" data-rv>
+        <label>Your Name<input name="name" required maxlength="60" autocomplete="name" /></label>
+        <label>Your Relationship with Kumar<input name="rel" maxlength="60" placeholder="Brother, friend, cousin…" /></label>
+        <label class="full">Your Birthday Wishes<textarea name="wish" required rows="4" maxlength="800"></textarea></label>
+        <label class="full">Your Favourite Memory<textarea name="memory" rows="3" maxlength="800"></textarea></label>
+        <div class="full form-foot">
+          <button class="pill pill-gold" type="submit">Send Your Love ❤️</button>
+          <a class="mail-link" id="mailLink" hidden>Also email it to Kumar ↗</a>
+        </div>
+      </form>
+      <div class="wall" id="wall" aria-live="polite"></div>
+    </section>
+
+    <!-- ── 14 · Connect ── -->
+    <section class="connect wrap light" id="connect">
+      <span class="eyebrow" data-rv>14 · Connect with Kumar</span>
+      <div class="connect-row">
+        <a href="mailto:kumar.vekay@hotmail.com" data-rv><small>Email</small>kumar.vekay@hotmail.com</a>
+        <a href="https://www.arvela.in/" target="_blank" rel="noopener" data-rv><small>Website</small>arvela.in</a>
+        <span data-rv><small>Location</small>Chennai, Tamil Nadu, India</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── 15 · Footer ── -->
+  <footer class="footer">
+    <p class="f-brand">K. KUMAR <span>|</span> EST. 1986</p>
+    <p class="f-big">40 Years Young. <em>Forever Awesome.</em></p>
+    <p>Simple But Significant.</p>
+    <p class="f-dates">08.12.1986 – 08.12.2026</p>
+    <p>Made with endless love for the world's most awesome brother. ❤️</p>
+    <p class="chant">Swamiye Saranam Ayyappa! 🙏</p>
+    <p class="f-end">The Legend Continues…</p>
+    <button class="pill pill-gold" id="celebrate" type="button">One more celebration 🎈</button>
+  </footer>
+
+  <!-- Gallery overlays: the photo page, the full list, the favourites drawer -->
+  <div class="rg-pill" id="rgPill" aria-hidden="true">OPEN THE PHOTO</div>
+  <section class="rgp" id="rgPage" hidden aria-label="Memory">
+    <div class="rgp-bar">
+      <button type="button" class="rgp-back" data-go="walk">← Back<span class="rgp-long"> to the gallery</span></button>
+      <div class="rg-toggle rgp-toggle" role="group" aria-label="View">
+        <button type="button" data-go="walk">Gallery</button>
+        <button type="button" data-go="list">List</button>
+      </div>
+      <button class="rg-ico" type="button" data-go="fav" aria-label="Open favourites"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.3 3 4.8 6.4 4.8c2.1 0 3.4 1.2 4.1 2.4h3c.7-1.2 2-2.4 4.1-2.4 3.4 0 5.2 3.5 3.6 6.6C19 15.6 12 20 12 20z" /></svg><i class="rg-badge" hidden>0</i></button>
+    </div>
+    <div class="rgp-wrap">
+      <div class="rgp-left">
+        <div class="rgp-img" id="rgpImg"></div>
+        <div class="rgp-meta rgp-late">
+          <span id="rgpIdx">1/74</span>
+          <button type="button" id="rgpRoom"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3zm0 0v18M4 7.5l8 4.5 8-4.5" /></svg>View in the gallery</button>
+          <button type="button" id="rgpFavIco" aria-label="Add to favourites"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21V3z" /></svg></button>
+        </div>
+      </div>
+      <div class="rgp-right rgp-late">
+        <h3 class="rgp-title" id="rgpTitle">Memory Nº 1</h3>
+        <p class="rgp-cat" id="rgpCat">Childhood Memories</p>
+        <p class="rgp-desc" id="rgpDesc"></p>
+        <p class="rgp-year">1986 — 2026 · <span id="rgpChap">Chapter 01 / 10</span></p>
+        <p class="rgp-tax">Every picture has a story. Tap the heart to keep this one close.</p>
+        <div class="rgp-opt" data-opt="frame">
+          <p class="rgp-lab">Frame <span></span></p>
+          <div class="rgp-chips rgp-frames">
+            <button type="button" data-v="none"><i class="fr-none"></i>Unframed</button>
+            <button type="button" data-v="gold" class="on"><i class="fr-gold"></i>Gold Frame</button>
+            <button type="button" data-v="polaroid"><i class="fr-pol"></i>Polaroid</button>
+          </div>
+        </div>
+        <div class="rgp-opt" data-opt="tone">
+          <p class="rgp-lab">Tone <span></span></p>
+          <div class="rgp-chips">
+            <button type="button" data-v="orig" class="on">Original</button>
+            <button type="button" data-v="warm">Warm Film</button>
+            <button type="button" data-v="bw">Black &amp; White</button>
+          </div>
+        </div>
+        <div class="rgp-opt" data-opt="fit">
+          <p class="rgp-lab">View <span></span></p>
+          <div class="rgp-chips">
+            <button type="button" data-v="fill" class="on">Fill the frame</button>
+            <button type="button" data-v="whole">Whole photo</button>
+          </div>
+        </div>
+        <div class="rgp-buy">
+          <div class="rgp-step"><button type="button" id="rgpPrev" aria-label="Previous memory">‹</button><span id="rgpNum">1</span><button type="button" id="rgpNext" aria-label="Next memory">›</button></div>
+          <button type="button" class="rgp-add" id="rgpAdd">♥ Add to favourites</button>
+        </div>
+        <div class="rgp-acc">
+          <div class="rgp-ai"><button type="button">The Story Behind It<i>+</i></button><div class="rgp-ab"><p id="rgpStory"></p></div></div>
+          <div class="rgp-ai"><button type="button">Share a Memory<i>+</i></button><div class="rgp-ab"><p>Remember this moment too? Leave Kumar a line on the <a href="#wishes" data-go="wishes">Birthday Wishes wall</a>, and it will be waiting for him.</p></div></div>
+          <div class="rgp-ai"><button type="button">About This Collection<i>+</i></button><div class="rgp-ab"><p>74 photographs across ten chapters of a life: forty years of family, friends, faith, roads and laughter, hung in one round gallery for one birthday.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="rgp-band rgp-late">
+      <h4>More from this chapter</h4>
+      <div class="rgp-cards" id="rgpMore"></div>
+    </div>
+  </section>
+
+  <section class="rgl" id="rgList" hidden aria-label="All memories">
+    <div class="rgp-bar">
+      <button type="button" class="rgp-back" data-go="walk">← Back<span class="rgp-long"> to the gallery</span></button>
+      <div class="rg-toggle rgp-toggle" role="group" aria-label="View">
+        <button type="button" data-go="walk">Gallery</button>
+        <button type="button" class="on" data-go="list">List</button>
+      </div>
+      <button class="rg-ico" type="button" data-go="fav" aria-label="Open favourites"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.3 3 4.8 6.4 4.8c2.1 0 3.4 1.2 4.1 2.4h3c.7-1.2 2-2.4 4.1-2.4 3.4 0 5.2 3.5 3.6 6.6C19 15.6 12 20 12 20z" /></svg><i class="rg-badge" hidden>0</i></button>
+    </div>
+    <h3 class="rgl-title">Memory Lane — all 74 memories</h3>
+    <div class="rgl-chips" id="rgListChips"></div>
+    <div class="rgl-grid" id="rgListGrid"></div>
+  </section>
+
+  <aside class="rgd" id="rgDrawer" aria-label="Favourites" aria-hidden="true">
+    <div class="rgd-head"><h4>Your favourites</h4><button type="button" id="rgdClose" aria-label="Close favourites">×</button></div>
+    <div class="rgd-items" id="rgdItems"></div>
+    <div class="rgd-foot">
+      <p><span>Saved</span><span id="rgdCount">0 memories</span></p>
+      <button type="button" class="rgp-add" data-go="wishes">Write Kumar a wish →</button>
+    </div>
+  </aside>
+  <div class="rgd-scrim" id="rgScrim" hidden></div>
+
+
+  <script src="js/vendor/balloons.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/lightning-text.js"></script>
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/SplitText.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/summit.js"></script>
+  <script src="js/universe.js"></script>
+  <script src="js/gallery3d.js"></script>
+  <script src="js/tunnel.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
